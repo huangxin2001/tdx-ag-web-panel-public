@@ -1,18 +1,18 @@
 window.THREE_PERIOD_PANEL_STATE = {
   "schema_version": "web-panel-state/v1",
-  "generated_at": "2026-10-28T14:54:02+08:00",
-  "currentDate": "2026-10-28",
-  "current_date": "2026-10-28",
+  "generated_at": "2026-11-11T20:00:29+08:00",
+  "currentDate": "2026-11-11",
+  "current_date": "2026-11-11",
   "panel_payload_mode": "lite",
   "project": {
     "name": "tdx-ag-three-period-split",
     "base_dir": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split"
   },
   "run": {
-    "date": "2026-10-28",
-    "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28",
-    "run_id": "20261028-close-145001879973",
-    "period": "close",
+    "date": "2026-11-11",
+    "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11",
+    "run_id": "20261111-review-200001614666",
+    "period": "review",
     "status": "failed",
     "manifest_status": "ok",
     "lineage_status": "ok"
@@ -24,7 +24,7 @@ window.THREE_PERIOD_PANEL_STATE = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "close-report",
-      "date": "2026-10-28",
+      "date": "2026-11-11",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -33,12 +33,12 @@ window.THREE_PERIOD_PANEL_STATE = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\close-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\close-report.json",
         "relative_path": "close-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\close-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\close-report.md",
         "relative_path": "close-report.md",
         "exists": false
       },
@@ -53,13 +53,13 @@ window.THREE_PERIOD_PANEL_STATE = {
       },
       "schedule": {
         "scheduled_time": "14:50",
-        "scheduled_at": "2026-10-28T14:50+08:00",
+        "scheduled_at": "2026-11-11T14:50+08:00",
         "due": true,
-        "automation_status": "precondition_failed",
-        "automation_status_label": "前置条件失败",
+        "automation_status": "missed_schedule",
+        "automation_status_label": "自动化错过",
         "diagnosis_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "manifest_status": "failed",
-        "manifest_json_status": "ok",
+        "manifest_status": "missing",
+        "manifest_json_status": "missing",
         "manifest_path": "workflow-manifest.close.json",
         "precondition_gaps_cn": [],
         "recovery_boundary_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
@@ -71,7 +71,7 @@ window.THREE_PERIOD_PANEL_STATE = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "morning-report",
-      "date": "2026-10-28",
+      "date": "2026-11-11",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -80,12 +80,12 @@ window.THREE_PERIOD_PANEL_STATE = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\morning-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\morning-report.json",
         "relative_path": "morning-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\morning-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\morning-report.md",
         "relative_path": "morning-report.md",
         "exists": false
       },
@@ -100,7 +100,7 @@ window.THREE_PERIOD_PANEL_STATE = {
       },
       "schedule": {
         "scheduled_time": "09:35",
-        "scheduled_at": "2026-10-28T09:35+08:00",
+        "scheduled_at": "2026-11-11T09:35+08:00",
         "due": true,
         "automation_status": "missed_schedule",
         "automation_status_label": "自动化错过",
@@ -118,7 +118,7 @@ window.THREE_PERIOD_PANEL_STATE = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "noon-report",
-      "date": "2026-10-28",
+      "date": "2026-11-11",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -127,12 +127,12 @@ window.THREE_PERIOD_PANEL_STATE = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\noon-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\noon-report.json",
         "relative_path": "noon-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\noon-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\noon-report.md",
         "relative_path": "noon-report.md",
         "exists": false
       },
@@ -147,13 +147,13 @@ window.THREE_PERIOD_PANEL_STATE = {
       },
       "schedule": {
         "scheduled_time": "11:35",
-        "scheduled_at": "2026-10-28T11:35+08:00",
+        "scheduled_at": "2026-11-11T11:35+08:00",
         "due": true,
         "automation_status": "precondition_failed",
         "automation_status_label": "前置条件失败",
         "diagnosis_cn": "当天早报未成功生成，午报不能补选新票。",
-        "manifest_status": "failed",
-        "manifest_json_status": "ok",
+        "manifest_status": "missing",
+        "manifest_json_status": "missing",
         "manifest_path": "workflow-manifest.noon.json",
         "precondition_gaps_cn": [
           "当天早报未成功生成，午报不能补选新票。"
@@ -167,7 +167,7 @@ window.THREE_PERIOD_PANEL_STATE = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "review-report",
-      "date": "2026-10-28",
+      "date": "2026-11-11",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -176,12 +176,12 @@ window.THREE_PERIOD_PANEL_STATE = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\review-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\review-report.json",
         "relative_path": "review-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\review-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\review-report.md",
         "relative_path": "review-report.md",
         "exists": false
       },
@@ -196,13 +196,13 @@ window.THREE_PERIOD_PANEL_STATE = {
       },
       "schedule": {
         "scheduled_time": "20:00",
-        "scheduled_at": "2026-10-28T20:00+08:00",
-        "due": false,
-        "automation_status": "not_due",
-        "automation_status_label": "未到计划时间",
-        "diagnosis_cn": "未到计划时间",
-        "manifest_status": "missing",
-        "manifest_json_status": "missing",
+        "scheduled_at": "2026-11-11T20:00+08:00",
+        "due": true,
+        "automation_status": "precondition_failed",
+        "automation_status_label": "前置条件失败",
+        "diagnosis_cn": "复盘缺少成功前三报：收盘报、早报、午报",
+        "manifest_status": "failed",
+        "manifest_json_status": "ok",
         "manifest_path": "workflow-manifest.review.json",
         "precondition_gaps_cn": [
           "复盘缺少成功前三报：收盘报、早报、午报"
@@ -215,57 +215,42 @@ window.THREE_PERIOD_PANEL_STATE = {
     {
       "key": "outer",
       "label": "外围闸门",
-      "status": "tailwind",
-      "score": 5,
-      "evidence_count": 16,
+      "status": "missing",
+      "score": "",
+      "evidence_count": 0,
       "missing_count": 0,
       "limitations_count": 0,
-      "top_evidence": [
-        "富时中国A50: +0.82%, 2026-10-28 14:35:07, sina_hq, a50_cfd",
-        "道琼斯: +0.03%, 2026-10-28 04:48:44, sina_hq, index_realtime",
-        "纳斯达克综合: +1.18%, 2026-10-28 05:30:00, sina_hq, index_realtime",
-        "标普500: +0.60%, 2026-10-28 04:48:24, sina_hq, index_realtime"
-      ],
-      "reason": "美股三大指数平均 +0.60%；纳斯达克偏强 +1.18%；A50 偏强 +0.82%；美股三大指数归因偏顺风: 美股风险偏好改善；VIX归因偏逆风: 波动率上行，避险升温；美元兑离岸人民币归因偏顺风: 人民币压力缓和；黄金归因偏顺风: 美元走弱/宽松预期主导黄金定价；白银归因偏顺风: 工业需求/风险偏好主导白银定价；布伦特原油归因偏逆风: 地缘冲突/供应中断或通胀压力推升风险"
+      "top_evidence": [],
+      "reason": ""
     },
     {
       "key": "domestic",
       "label": "国内闸门",
-      "status": "flat",
-      "score": 0,
-      "evidence_count": 5,
+      "status": "missing",
+      "score": "",
+      "evidence_count": 0,
       "missing_count": 0,
       "limitations_count": 0,
-      "top_evidence": [
-        "policy_signal: 9月香港私人住宅楼价指数按月升0.19% 高力：维持全年楼价升8%至10%预测",
-        "industry_news_signal: 异动快报：天润工业（002283）10月28日11点24分触及涨停板",
-        "industry_news_signal: 异动快报：沪光股份（605333）10月28日11点24分触及涨停板",
-        "regulatory_signal: 【券商聚焦】中泰国际：料港股大市持平，恒指23200点遇阻"
-      ],
-      "reason": "国内侧证据不足以强判顺风，按平局处理"
+      "top_evidence": [],
+      "reason": ""
     },
     {
       "key": "emotion_trend",
       "label": "情绪/趋势闸门",
-      "status": "tailwind",
-      "score": 10,
-      "evidence_count": 10,
+      "status": "missing",
+      "score": "",
+      "evidence_count": 0,
       "missing_count": 0,
       "limitations_count": 0,
-      "top_evidence": [
-        "指数趋势偏顺风（涨跌幅 1.86%）。",
-        "盘中趋势偏横盘（15分钟涨跌幅 -0.40%）。",
-        "成交额信号偏顺风，质量需复核。",
-        "涨停约 69 只，跌停约 7 只。"
-      ],
-      "reason": "指数趋势偏顺风（涨跌幅 1.86%）；盘中趋势偏横盘（15分钟涨跌幅 -0.40%）；成交额信号偏顺风，质量需复核；涨停约 69 只，跌停约 7 只；连板结构偏顺风，最高约 5 连板。"
+      "top_evidence": [],
+      "reason": ""
     }
   ],
   "candidates": [],
   "candidate_source_context": {},
   "four_layer_tracking": {
     "status": "missing",
-    "period": "close",
+    "period": "review",
     "records": [],
     "summary": {},
     "tracking_coverage": {}
@@ -276,14 +261,14 @@ window.THREE_PERIOD_PANEL_STATE = {
     "failed_count": 0,
     "query_symbol_count": 0,
     "source_groups": [],
-    "source_run_date": "2026-10-28",
+    "source_run_date": "2026-11-11",
     "records": [],
     "final_ranking": {
       "items": [],
       "summary": ""
     },
     "file": {
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\overnight-report-brief.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\overnight-report-brief.close.json",
       "relative_path": "overnight-report-brief.close.json",
       "exists": false
     }
@@ -298,22 +283,22 @@ window.THREE_PERIOD_PANEL_STATE = {
     "proposals": [],
     "files": {
       "proposals": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\rule-upgrade-proposals.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\rule-upgrade-proposals.json",
         "relative_path": "rule-upgrade-proposals.json",
         "exists": false
       },
       "approvals": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\rule-upgrade-approvals.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\rule-upgrade-approvals.json",
         "relative_path": "rule-upgrade-approvals.json",
         "exists": false
       },
       "learning_validation": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\learning-validation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\learning-validation.json",
         "relative_path": "learning-validation.json",
         "exists": false
       },
       "implementation": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\rule-upgrade-implementation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\rule-upgrade-implementation.json",
         "relative_path": "rule-upgrade-implementation.json",
         "exists": false
       }
@@ -322,7 +307,7 @@ window.THREE_PERIOD_PANEL_STATE = {
   "trader_review": {
     "schema_version": "trader_review_workbench.v1",
     "status": "missing",
-    "date": "2026-10-28",
+    "date": "2026-11-11",
     "title": "交易员复盘工作台",
     "one_liner": "正式票收益样本不足，复盘只做资料不足标记。 正式票收益偏弱但证据不足以证明选股逻辑失效，先按纪律内亏损和数据/执行缺口拆分。",
     "market_tone_label": "偏弱复盘",
@@ -331,9 +316,9 @@ window.THREE_PERIOD_PANEL_STATE = {
     "side_channel_sample_count": 0,
     "formal_return_text": "正式票收益样本不足，复盘只做资料不足标记。",
     "side_return_text": "旁路样本收益未完整定价，只能继续观察。",
-    "return_source_close_date": "2026-10-28",
-    "return_backfill_date": "2026-10-28",
-    "return_context_text": "2026-10-28 当前样本",
+    "return_source_close_date": "2026-11-11",
+    "return_backfill_date": "2026-11-11",
+    "return_context_text": "2026-11-11 当前样本",
     "cross_date_review_return": false,
     "core_cause": "正式票收益偏弱但证据不足以证明选股逻辑失效，先按纪律内亏损和数据/执行缺口拆分。",
     "consensus": {
@@ -414,37 +399,37 @@ window.THREE_PERIOD_PANEL_STATE = {
     },
     "source_files": {
       "paper_trade_summary": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\paper-trade-summary.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\paper-trade-summary.json",
         "relative_path": "paper-trade-summary.json",
         "exists": false
       },
       "reverse_miss": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\reverse-miss.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\reverse-miss.json",
         "relative_path": "reverse-miss.json",
         "exists": false
       },
       "ultra_short_review": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\ultra-short-review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\ultra-short-review.json",
         "relative_path": "ultra-short-review.json",
         "exists": false
       },
       "longxia_second_review": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\second-review.longxia.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\second-review.longxia.review.json",
         "relative_path": "second-review.longxia.review.json",
         "exists": false
       },
       "longxia_second_review_validation": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\longxia-second-review-validation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\longxia-second-review-validation.json",
         "relative_path": "longxia-second-review-validation.json",
         "exists": false
       },
       "rule_upgrade_proposals": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\rule-upgrade-proposals.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\rule-upgrade-proposals.json",
         "relative_path": "rule-upgrade-proposals.json",
         "exists": false
       },
       "review_markdown": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-10-28\\review-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-11\\review-report.md",
         "relative_path": "review-report.md",
         "exists": false
       }
@@ -465,17 +450,16 @@ window.THREE_PERIOD_PANEL_STATE = {
   },
   "automation_schedule": {
     "by_status": {
-      "precondition_failed": 2,
-      "missed_schedule": 1,
-      "not_due": 1
+      "missed_schedule": 2,
+      "precondition_failed": 2
     },
     "items": [
       {
         "period": "close",
         "label": "收盘报",
-        "status": "precondition_failed",
+        "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-10-28T14:50+08:00",
+        "scheduled_at": "2026-11-11T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
       {
@@ -483,7 +467,7 @@ window.THREE_PERIOD_PANEL_STATE = {
         "label": "早报",
         "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-10-28T09:35+08:00",
+        "scheduled_at": "2026-11-11T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
       {
@@ -491,32 +475,32 @@ window.THREE_PERIOD_PANEL_STATE = {
         "label": "午报",
         "status": "precondition_failed",
         "reason_cn": "当天早报未成功生成，午报不能补选新票。",
-        "scheduled_at": "2026-10-28T11:35+08:00",
+        "scheduled_at": "2026-11-11T11:35+08:00",
         "recovery_policy_cn": "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
       },
       {
         "period": "review",
         "label": "复盘报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-10-28T20:00+08:00",
+        "status": "precondition_failed",
+        "reason_cn": "复盘缺少成功前三报：收盘报、早报、午报",
+        "scheduled_at": "2026-11-11T20:00+08:00",
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
-    "missed_count": 1,
+    "missed_count": 2,
     "failed_count": 2,
     "incomplete_count": 0
   },
   "web_panel_status_summary": {
     "schema_version": "web-panel-status-summary/v1",
-    "currentDate": "2026-10-28",
-    "current_date": "2026-10-28",
+    "currentDate": "2026-11-11",
+    "current_date": "2026-11-11",
     "status": "empty",
-    "headline_cn": "当前日期 2026-10-28：0/4 四报已生成，错过自动化 1 项，前置失败 2 项",
+    "headline_cn": "当前日期 2026-11-11：0/4 四报已生成，错过自动化 2 项，前置失败 2 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 44,
+      "missing_count": 64,
       "invalid_count": 2,
       "incomplete_count": 0,
       "headwind_count": 0,
@@ -524,17 +508,16 @@ window.THREE_PERIOD_PANEL_STATE = {
       "empty_count": 0
     },
     "schedule_counts": {
-      "precondition_failed": 2,
-      "missed_schedule": 1,
-      "not_due": 1
+      "missed_schedule": 2,
+      "precondition_failed": 2
     },
     "schedule_items": [
       {
         "period": "close",
         "label": "收盘报",
-        "status": "precondition_failed",
+        "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-10-28T14:50+08:00",
+        "scheduled_at": "2026-11-11T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
       {
@@ -542,7 +525,7 @@ window.THREE_PERIOD_PANEL_STATE = {
         "label": "早报",
         "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-10-28T09:35+08:00",
+        "scheduled_at": "2026-11-11T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
       {
@@ -550,35 +533,36 @@ window.THREE_PERIOD_PANEL_STATE = {
         "label": "午报",
         "status": "precondition_failed",
         "reason_cn": "当天早报未成功生成，午报不能补选新票。",
-        "scheduled_at": "2026-10-28T11:35+08:00",
+        "scheduled_at": "2026-11-11T11:35+08:00",
         "recovery_policy_cn": "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
       },
       {
         "period": "review",
         "label": "复盘报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-10-28T20:00+08:00",
+        "status": "precondition_failed",
+        "reason_cn": "复盘缺少成功前三报：收盘报、早报、午报",
+        "scheduled_at": "2026-11-11T20:00+08:00",
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
     "missing_reports": [
       "close",
       "morning",
-      "noon"
+      "noon",
+      "review"
     ],
     "user_visible_note_cn": "顶部状态条只统计当前应当已经落盘的异常项；复盘未到时间、链路说明性节点和环境偏谨慎不再算作缺失或扫描不完整。"
   },
   "top_status_summary": {
     "schema_version": "web-panel-status-summary/v1",
-    "currentDate": "2026-10-28",
-    "current_date": "2026-10-28",
+    "currentDate": "2026-11-11",
+    "current_date": "2026-11-11",
     "status": "empty",
-    "headline_cn": "当前日期 2026-10-28：0/4 四报已生成，错过自动化 1 项，前置失败 2 项",
+    "headline_cn": "当前日期 2026-11-11：0/4 四报已生成，错过自动化 2 项，前置失败 2 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 44,
+      "missing_count": 64,
       "invalid_count": 2,
       "incomplete_count": 0,
       "headwind_count": 0,
@@ -586,17 +570,16 @@ window.THREE_PERIOD_PANEL_STATE = {
       "empty_count": 0
     },
     "schedule_counts": {
-      "precondition_failed": 2,
-      "missed_schedule": 1,
-      "not_due": 1
+      "missed_schedule": 2,
+      "precondition_failed": 2
     },
     "schedule_items": [
       {
         "period": "close",
         "label": "收盘报",
-        "status": "precondition_failed",
+        "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-10-28T14:50+08:00",
+        "scheduled_at": "2026-11-11T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
       {
@@ -604,7 +587,7 @@ window.THREE_PERIOD_PANEL_STATE = {
         "label": "早报",
         "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-10-28T09:35+08:00",
+        "scheduled_at": "2026-11-11T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
       {
@@ -612,22 +595,23 @@ window.THREE_PERIOD_PANEL_STATE = {
         "label": "午报",
         "status": "precondition_failed",
         "reason_cn": "当天早报未成功生成，午报不能补选新票。",
-        "scheduled_at": "2026-10-28T11:35+08:00",
+        "scheduled_at": "2026-11-11T11:35+08:00",
         "recovery_policy_cn": "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
       },
       {
         "period": "review",
         "label": "复盘报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-10-28T20:00+08:00",
+        "status": "precondition_failed",
+        "reason_cn": "复盘缺少成功前三报：收盘报、早报、午报",
+        "scheduled_at": "2026-11-11T20:00+08:00",
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
     "missing_reports": [
       "close",
       "morning",
-      "noon"
+      "noon",
+      "review"
     ],
     "user_visible_note_cn": "顶部状态条只统计当前应当已经落盘的异常项；复盘未到时间、链路说明性节点和环境偏谨慎不再算作缺失或扫描不完整。"
   },
@@ -639,15 +623,14 @@ window.THREE_PERIOD_PANEL_STATE = {
     "four_layer_visible": 0,
     "rule_upgrade_pending": 0,
     "trader_review_status": "missing",
-    "data_sources_ok": 6,
+    "data_sources_ok": 2,
     "warnings": 0,
-    "automation_missed": 1,
+    "automation_missed": 2,
     "automation_failed": 2,
     "automation_incomplete": 0,
     "lineage_nodes": 39,
     "automation_status_counts": {
-      "missed_schedule": 1,
-      "not_due": 1,
+      "missed_schedule": 2,
       "precondition_failed": 2
     },
     "panel_payload_mode": "lite"
