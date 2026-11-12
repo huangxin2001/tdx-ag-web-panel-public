@@ -1,6 +1,6 @@
 window.THREE_PERIOD_PANEL_STATE_FULL = {
   "schema_version": "web-panel-state/v1",
-  "generated_at": "2026-11-12T11:35:13+08:00",
+  "generated_at": "2026-11-12T14:54:01+08:00",
   "currentDate": "2026-11-12",
   "current_date": "2026-11-12",
   "panel_payload_mode": "full",
@@ -11,8 +11,8 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   "run": {
     "date": "2026-11-12",
     "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-12",
-    "run_id": "20261112-noon-113501135093",
-    "period": "noon",
+    "run_id": "20261112-close-145000948085",
+    "period": "close",
     "status": "failed",
     "manifest_status": "ok",
     "lineage_status": "ok"
@@ -54,12 +54,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "schedule": {
         "scheduled_time": "14:50",
         "scheduled_at": "2026-11-12T14:50+08:00",
-        "due": false,
-        "automation_status": "not_due",
-        "automation_status_label": "未到计划时间",
-        "diagnosis_cn": "未到计划时间",
-        "manifest_status": "missing",
-        "manifest_json_status": "missing",
+        "due": true,
+        "automation_status": "precondition_failed",
+        "automation_status_label": "前置条件失败",
+        "diagnosis_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
+        "manifest_status": "failed",
+        "manifest_json_status": "ok",
         "manifest_path": "workflow-manifest.close.json",
         "precondition_gaps_cn": [],
         "recovery_boundary_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
@@ -250,7 +250,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   "candidate_source_context": {},
   "four_layer_tracking": {
     "status": "missing",
-    "period": "noon",
+    "period": "close",
     "records": [],
     "summary": {},
     "tracking_coverage": {}
@@ -526,8 +526,8 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
             "close-report.md"
           ],
           "write_files": [],
-          "status": "incomplete",
-          "result_cn": "未到计划时间",
+          "status": "failed",
+          "result_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
           "missing_or_risk_cn": [
             "计划时间：2026-11-12T14:50+08:00",
             "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
@@ -1135,9 +1135,9 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-12\\workflow-manifest.json",
         "relative_path": "runs/2026-11-12/workflow-manifest.json",
         "exists": true,
-        "size": 14307,
-        "modified_at": "2026-11-12T11:35:13+08:00",
-        "sha256": "4c8247e3112b82dd02f3e988cf51ddcb0ad05930d47f714abbfd84c69ece6e68"
+        "size": 31257,
+        "modified_at": "2026-11-12T14:54:01+08:00",
+        "sha256": "a9033c9fd64af12143a2564a8413c4a0b83e4f3fa58589b931e42a47e718459c"
       }
     },
     {
@@ -1148,9 +1148,9 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-12\\data-lineage.json",
         "relative_path": "runs/2026-11-12/data-lineage.json",
         "exists": true,
-        "size": 15997,
-        "modified_at": "2026-11-12T11:35:13+08:00",
-        "sha256": "4a5cbe5aaeb973b27408295449699aa41324dc32c256abb635be79c0738da51f"
+        "size": 18279,
+        "modified_at": "2026-11-12T14:54:01+08:00",
+        "sha256": "9ea1d9b332beefc501d6e6f5f89ded3c3a55a025b6a490f1f768c31167e7070b"
       }
     },
     {
@@ -1166,16 +1166,16 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   ],
   "automation_schedule": {
     "by_status": {
-      "not_due": 2,
+      "precondition_failed": 2,
       "missed_schedule": 1,
-      "precondition_failed": 1
+      "not_due": 1
     },
     "items": [
       {
         "period": "close",
         "label": "收盘报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
+        "status": "precondition_failed",
+        "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
         "scheduled_at": "2026-11-12T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
@@ -1205,7 +1205,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       }
     ],
     "missed_count": 1,
-    "failed_count": 1,
+    "failed_count": 2,
     "incomplete_count": 0
   },
   "web_panel_status_summary": {
@@ -1213,28 +1213,28 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "currentDate": "2026-11-12",
     "current_date": "2026-11-12",
     "status": "empty",
-    "headline_cn": "当前日期 2026-11-12：0/4 四报已生成，错过自动化 1 项，前置失败 1 项",
+    "headline_cn": "当前日期 2026-11-12：0/4 四报已生成，错过自动化 1 项，前置失败 2 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 32,
-      "invalid_count": 1,
+      "missing_count": 51,
+      "invalid_count": 2,
       "incomplete_count": 0,
       "headwind_count": 0,
       "stale_count": 0,
       "empty_count": 0
     },
     "schedule_counts": {
-      "not_due": 2,
+      "precondition_failed": 2,
       "missed_schedule": 1,
-      "precondition_failed": 1
+      "not_due": 1
     },
     "schedule_items": [
       {
         "period": "close",
         "label": "收盘报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
+        "status": "precondition_failed",
+        "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
         "scheduled_at": "2026-11-12T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
@@ -1264,6 +1264,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       }
     ],
     "missing_reports": [
+      "close",
       "morning",
       "noon"
     ],
@@ -1274,28 +1275,28 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "currentDate": "2026-11-12",
     "current_date": "2026-11-12",
     "status": "empty",
-    "headline_cn": "当前日期 2026-11-12：0/4 四报已生成，错过自动化 1 项，前置失败 1 项",
+    "headline_cn": "当前日期 2026-11-12：0/4 四报已生成，错过自动化 1 项，前置失败 2 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 32,
-      "invalid_count": 1,
+      "missing_count": 51,
+      "invalid_count": 2,
       "incomplete_count": 0,
       "headwind_count": 0,
       "stale_count": 0,
       "empty_count": 0
     },
     "schedule_counts": {
-      "not_due": 2,
+      "precondition_failed": 2,
       "missed_schedule": 1,
-      "precondition_failed": 1
+      "not_due": 1
     },
     "schedule_items": [
       {
         "period": "close",
         "label": "收盘报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
+        "status": "precondition_failed",
+        "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
         "scheduled_at": "2026-11-12T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
@@ -1325,6 +1326,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       }
     ],
     "missing_reports": [
+      "close",
       "morning",
       "noon"
     ],
@@ -1685,18 +1687,18 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-12\\workflow-manifest.json",
       "relative_path": "runs/2026-11-12/workflow-manifest.json",
       "exists": true,
-      "size": 14307,
-      "modified_at": "2026-11-12T11:35:13+08:00",
-      "sha256": "4c8247e3112b82dd02f3e988cf51ddcb0ad05930d47f714abbfd84c69ece6e68"
+      "size": 31257,
+      "modified_at": "2026-11-12T14:54:01+08:00",
+      "sha256": "a9033c9fd64af12143a2564a8413c4a0b83e4f3fa58589b931e42a47e718459c"
     },
     {
       "name": "data-lineage.json",
       "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-11-12\\data-lineage.json",
       "relative_path": "runs/2026-11-12/data-lineage.json",
       "exists": true,
-      "size": 15997,
-      "modified_at": "2026-11-12T11:35:13+08:00",
-      "sha256": "4a5cbe5aaeb973b27408295449699aa41324dc32c256abb635be79c0738da51f"
+      "size": 18279,
+      "modified_at": "2026-11-12T14:54:01+08:00",
+      "sha256": "9ea1d9b332beefc501d6e6f5f89ded3c3a55a025b6a490f1f768c31167e7070b"
     }
   ],
   "summary": {
@@ -1709,13 +1711,13 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "data_sources_ok": 2,
     "warnings": 0,
     "automation_missed": 1,
-    "automation_failed": 1,
+    "automation_failed": 2,
     "automation_incomplete": 0,
-    "lineage_nodes": 36,
+    "lineage_nodes": 39,
     "automation_status_counts": {
       "missed_schedule": 1,
-      "not_due": 2,
-      "precondition_failed": 1
+      "not_due": 1,
+      "precondition_failed": 2
     },
     "panel_payload_mode": "full"
   },
