@@ -1,6 +1,6 @@
 window.THREE_PERIOD_PANEL_STATE = {
   "schema_version": "web-panel-state/v1",
-  "generated_at": "2026-12-09T09:00:18+08:00",
+  "generated_at": "2026-12-09T09:39:35+08:00",
   "currentDate": "2026-12-09",
   "current_date": "2026-12-09",
   "panel_payload_mode": "lite",
@@ -11,11 +11,11 @@ window.THREE_PERIOD_PANEL_STATE = {
   "run": {
     "date": "2026-12-09",
     "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09",
-    "run_id": "",
-    "period": "",
-    "status": "missing",
-    "manifest_status": "missing",
-    "lineage_status": "missing"
+    "run_id": "20261209-morning-093501404356",
+    "period": "morning",
+    "status": "failed",
+    "manifest_status": "ok",
+    "lineage_status": "ok"
   },
   "reports": [
     {
@@ -101,12 +101,12 @@ window.THREE_PERIOD_PANEL_STATE = {
       "schedule": {
         "scheduled_time": "09:35",
         "scheduled_at": "2026-12-09T09:35+08:00",
-        "due": false,
-        "automation_status": "not_due",
-        "automation_status_label": "未到计划时间",
-        "diagnosis_cn": "未到计划时间",
-        "manifest_status": "missing",
-        "manifest_json_status": "missing",
+        "due": true,
+        "automation_status": "precondition_failed",
+        "automation_status_label": "前置条件失败",
+        "diagnosis_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
+        "manifest_status": "failed",
+        "manifest_json_status": "ok",
         "manifest_path": "workflow-manifest.morning.json",
         "precondition_gaps_cn": [],
         "recovery_boundary_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
@@ -250,27 +250,301 @@ window.THREE_PERIOD_PANEL_STATE = {
   "candidate_source_context": {},
   "four_layer_tracking": {
     "status": "missing",
-    "period": "",
+    "period": "morning",
     "records": [],
     "summary": {},
     "tracking_coverage": {}
   },
   "overnight_report_brief": {
-    "status": "missing",
+    "status": "partial",
     "covered_count": 0,
-    "failed_count": 0,
-    "query_symbol_count": 0,
-    "source_groups": [],
-    "source_run_date": "2026-12-09",
-    "records": [],
+    "failed_count": 11,
+    "query_symbol_count": 11,
+    "source_groups": [
+      "formal_top3",
+      "open_drive_watch",
+      "overnight_limit_watch",
+      "theme_rotation_watch"
+    ],
+    "source_run_date": "2026-07-10",
+    "records": [
+      {
+        "symbol": "002174",
+        "name": "游族网络",
+        "groups": [
+          "formal_top3"
+        ],
+        "group_labels": [
+          "正式 Top3"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "600633",
+        "name": "浙数文化",
+        "groups": [
+          "formal_top3"
+        ],
+        "group_labels": [
+          "正式 Top3"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "000990",
+        "name": "诚志股份",
+        "groups": [
+          "open_drive_watch"
+        ],
+        "group_labels": [
+          "早盘驱动观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "002201",
+        "name": "九鼎新材",
+        "groups": [
+          "open_drive_watch"
+        ],
+        "group_labels": [
+          "早盘驱动观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "002832",
+        "name": "比音勒芬",
+        "groups": [
+          "open_drive_watch"
+        ],
+        "group_labels": [
+          "早盘驱动观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "000980",
+        "name": "众泰汽车",
+        "groups": [
+          "overnight_limit_watch"
+        ],
+        "group_labels": [
+          "隔夜涨停观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "002929",
+        "name": "润建股份",
+        "groups": [
+          "overnight_limit_watch"
+        ],
+        "group_labels": [
+          "隔夜涨停观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "600986",
+        "name": "浙文互联",
+        "groups": [
+          "overnight_limit_watch"
+        ],
+        "group_labels": [
+          "隔夜涨停观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "002300",
+        "name": "太阳电缆",
+        "groups": [
+          "theme_rotation_watch"
+        ],
+        "group_labels": [
+          "题材轮动观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "600536",
+        "name": "中国软件",
+        "groups": [
+          "theme_rotation_watch"
+        ],
+        "group_labels": [
+          "题材轮动观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      },
+      {
+        "symbol": "601619",
+        "name": "嘉泽新能",
+        "groups": [
+          "theme_rotation_watch"
+        ],
+        "group_labels": [
+          "题材轮动观察"
+        ],
+        "original_text": "",
+        "summary_short": "",
+        "stance": "",
+        "catalyst": "",
+        "risk": "",
+        "action_hint": "暂无龙虾结论",
+        "status": "missing"
+      }
+    ],
     "final_ranking": {
-      "items": [],
+      "items": [
+        {
+          "rank": 1,
+          "symbol": "002174",
+          "name": "游族网络",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 2,
+          "symbol": "600633",
+          "name": "浙数文化",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 3,
+          "symbol": "000990",
+          "name": "诚志股份",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 4,
+          "symbol": "002201",
+          "name": "九鼎新材",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 5,
+          "symbol": "002832",
+          "name": "比音勒芬",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 6,
+          "symbol": "000980",
+          "name": "众泰汽车",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 7,
+          "symbol": "002929",
+          "name": "润建股份",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 8,
+          "symbol": "600986",
+          "name": "浙文互联",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 9,
+          "symbol": "002300",
+          "name": "太阳电缆",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 10,
+          "symbol": "600536",
+          "name": "中国软件",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        },
+        {
+          "rank": 11,
+          "symbol": "601619",
+          "name": "嘉泽新能",
+          "verdict": "",
+          "text": "暂无龙虾结论"
+        }
+      ],
       "summary": ""
     },
     "file": {
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\overnight-report-brief.close.json",
-      "relative_path": "overnight-report-brief.close.json",
-      "exists": false
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-07-10\\overnight-report-brief.close.json",
+      "relative_path": "runs/2026-07-10/overnight-report-brief.close.json",
+      "exists": true,
+      "size": 101647,
+      "modified_at": "2026-07-10T15:08:05+08:00",
+      "sha256": "0a9f31a83382ca4e42b33071ed9e95d78a2b20131af41037c32567395daadecf"
     }
   },
   "rule_upgrade_proposals": {
@@ -450,7 +724,8 @@ window.THREE_PERIOD_PANEL_STATE = {
   },
   "automation_schedule": {
     "by_status": {
-      "not_due": 4
+      "not_due": 3,
+      "precondition_failed": 1
     },
     "items": [
       {
@@ -464,8 +739,8 @@ window.THREE_PERIOD_PANEL_STATE = {
       {
         "period": "morning",
         "label": "早报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
+        "status": "precondition_failed",
+        "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
         "scheduled_at": "2026-12-09T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
@@ -487,7 +762,7 @@ window.THREE_PERIOD_PANEL_STATE = {
       }
     ],
     "missed_count": 0,
-    "failed_count": 0,
+    "failed_count": 1,
     "incomplete_count": 0
   },
   "web_panel_status_summary": {
@@ -495,19 +770,20 @@ window.THREE_PERIOD_PANEL_STATE = {
     "currentDate": "2026-12-09",
     "current_date": "2026-12-09",
     "status": "empty",
-    "headline_cn": "当前日期 2026-12-09：0/4 四报已生成",
+    "headline_cn": "当前日期 2026-12-09：0/4 四报已生成，前置失败 1 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 16,
-      "invalid_count": 0,
+      "missing_count": 22,
+      "invalid_count": 1,
       "incomplete_count": 0,
       "headwind_count": 0,
       "stale_count": 0,
       "empty_count": 0
     },
     "schedule_counts": {
-      "not_due": 4
+      "not_due": 3,
+      "precondition_failed": 1
     },
     "schedule_items": [
       {
@@ -521,8 +797,8 @@ window.THREE_PERIOD_PANEL_STATE = {
       {
         "period": "morning",
         "label": "早报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
+        "status": "precondition_failed",
+        "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
         "scheduled_at": "2026-12-09T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
@@ -543,7 +819,9 @@ window.THREE_PERIOD_PANEL_STATE = {
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
-    "missing_reports": [],
+    "missing_reports": [
+      "morning"
+    ],
     "user_visible_note_cn": "顶部状态条只统计当前应当已经落盘的异常项；复盘未到时间、链路说明性节点和环境偏谨慎不再算作缺失或扫描不完整。"
   },
   "top_status_summary": {
@@ -551,19 +829,20 @@ window.THREE_PERIOD_PANEL_STATE = {
     "currentDate": "2026-12-09",
     "current_date": "2026-12-09",
     "status": "empty",
-    "headline_cn": "当前日期 2026-12-09：0/4 四报已生成",
+    "headline_cn": "当前日期 2026-12-09：0/4 四报已生成，前置失败 1 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 16,
-      "invalid_count": 0,
+      "missing_count": 22,
+      "invalid_count": 1,
       "incomplete_count": 0,
       "headwind_count": 0,
       "stale_count": 0,
       "empty_count": 0
     },
     "schedule_counts": {
-      "not_due": 4
+      "not_due": 3,
+      "precondition_failed": 1
     },
     "schedule_items": [
       {
@@ -577,8 +856,8 @@ window.THREE_PERIOD_PANEL_STATE = {
       {
         "period": "morning",
         "label": "早报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
+        "status": "precondition_failed",
+        "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
         "scheduled_at": "2026-12-09T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
@@ -599,7 +878,9 @@ window.THREE_PERIOD_PANEL_STATE = {
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
-    "missing_reports": [],
+    "missing_reports": [
+      "morning"
+    ],
     "user_visible_note_cn": "顶部状态条只统计当前应当已经落盘的异常项；复盘未到时间、链路说明性节点和环境偏谨慎不再算作缺失或扫描不完整。"
   },
   "visibility_audit": {},
@@ -610,14 +891,15 @@ window.THREE_PERIOD_PANEL_STATE = {
     "four_layer_visible": 0,
     "rule_upgrade_pending": 0,
     "trader_review_status": "missing",
-    "data_sources_ok": 1,
+    "data_sources_ok": 3,
     "warnings": 0,
     "automation_missed": 0,
-    "automation_failed": 0,
+    "automation_failed": 1,
     "automation_incomplete": 0,
-    "lineage_nodes": 0,
+    "lineage_nodes": 37,
     "automation_status_counts": {
-      "not_due": 4
+      "not_due": 3,
+      "precondition_failed": 1
     },
     "panel_payload_mode": "lite"
   },
