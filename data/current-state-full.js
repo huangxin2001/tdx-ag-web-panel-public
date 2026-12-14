@@ -1,18 +1,18 @@
 window.THREE_PERIOD_PANEL_STATE_FULL = {
   "schema_version": "web-panel-state/v1",
-  "generated_at": "2026-12-09T09:39:35+08:00",
-  "currentDate": "2026-12-09",
-  "current_date": "2026-12-09",
+  "generated_at": "2026-12-14T11:35:14+08:00",
+  "currentDate": "2026-12-14",
+  "current_date": "2026-12-14",
   "panel_payload_mode": "full",
   "project": {
     "name": "tdx-ag-three-period-split",
     "base_dir": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split"
   },
   "run": {
-    "date": "2026-12-09",
-    "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09",
-    "run_id": "20261209-morning-093501404356",
-    "period": "morning",
+    "date": "2026-12-14",
+    "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14",
+    "run_id": "20261214-noon-113501841444",
+    "period": "noon",
     "status": "failed",
     "manifest_status": "ok",
     "lineage_status": "ok"
@@ -24,7 +24,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "close-report",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -33,12 +33,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-report.json",
         "relative_path": "close-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-report.md",
         "relative_path": "close-report.md",
         "exists": false
       },
@@ -53,7 +53,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       },
       "schedule": {
         "scheduled_time": "14:50",
-        "scheduled_at": "2026-12-09T14:50+08:00",
+        "scheduled_at": "2026-12-14T14:50+08:00",
         "due": false,
         "automation_status": "not_due",
         "automation_status_label": "未到计划时间",
@@ -71,7 +71,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "morning-report",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -80,12 +80,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-report.json",
         "relative_path": "morning-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-report.md",
         "relative_path": "morning-report.md",
         "exists": false
       },
@@ -100,13 +100,13 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       },
       "schedule": {
         "scheduled_time": "09:35",
-        "scheduled_at": "2026-12-09T09:35+08:00",
+        "scheduled_at": "2026-12-14T09:35+08:00",
         "due": true,
-        "automation_status": "precondition_failed",
-        "automation_status_label": "前置条件失败",
+        "automation_status": "missed_schedule",
+        "automation_status_label": "自动化错过",
         "diagnosis_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "manifest_status": "failed",
-        "manifest_json_status": "ok",
+        "manifest_status": "missing",
+        "manifest_json_status": "missing",
         "manifest_path": "workflow-manifest.morning.json",
         "precondition_gaps_cn": [],
         "recovery_boundary_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
@@ -118,7 +118,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "noon-report",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -127,12 +127,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\noon-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\noon-report.json",
         "relative_path": "noon-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\noon-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\noon-report.md",
         "relative_path": "noon-report.md",
         "exists": false
       },
@@ -147,13 +147,13 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       },
       "schedule": {
         "scheduled_time": "11:35",
-        "scheduled_at": "2026-12-09T11:35+08:00",
-        "due": false,
-        "automation_status": "not_due",
-        "automation_status_label": "未到计划时间",
-        "diagnosis_cn": "未到计划时间",
-        "manifest_status": "missing",
-        "manifest_json_status": "missing",
+        "scheduled_at": "2026-12-14T11:35+08:00",
+        "due": true,
+        "automation_status": "precondition_failed",
+        "automation_status_label": "前置条件失败",
+        "diagnosis_cn": "当天早报未成功生成，午报不能补选新票。",
+        "manifest_status": "failed",
+        "manifest_json_status": "ok",
         "manifest_path": "workflow-manifest.noon.json",
         "precondition_gaps_cn": [
           "当天早报未成功生成，午报不能补选新票。"
@@ -167,7 +167,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "json_status": "missing",
       "markdown_status": "missing",
       "report_type": "review-report",
-      "date": "2026-12-09",
+      "date": "2026-12-14",
       "generated_at": "",
       "recommendation_mode": "",
       "candidate_count": 0,
@@ -176,12 +176,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "handoff_count": 0,
       "buy_top3_count": 0,
       "json_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\review-report.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\review-report.json",
         "relative_path": "review-report.json",
         "exists": false
       },
       "markdown_file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\review-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\review-report.md",
         "relative_path": "review-report.md",
         "exists": false
       },
@@ -196,7 +196,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       },
       "schedule": {
         "scheduled_time": "20:00",
-        "scheduled_at": "2026-12-09T20:00+08:00",
+        "scheduled_at": "2026-12-14T20:00+08:00",
         "due": false,
         "automation_status": "not_due",
         "automation_status_label": "未到计划时间",
@@ -250,7 +250,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   "candidate_source_context": {},
   "four_layer_tracking": {
     "status": "missing",
-    "period": "morning",
+    "period": "noon",
     "records": [],
     "summary": {},
     "tracking_coverage": {}
@@ -286,295 +286,21 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     }
   },
   "overnight_report_brief": {
-    "status": "partial",
+    "status": "missing",
     "covered_count": 0,
-    "failed_count": 11,
-    "query_symbol_count": 11,
-    "source_groups": [
-      "formal_top3",
-      "open_drive_watch",
-      "overnight_limit_watch",
-      "theme_rotation_watch"
-    ],
-    "source_run_date": "2026-07-10",
-    "records": [
-      {
-        "symbol": "002174",
-        "name": "游族网络",
-        "groups": [
-          "formal_top3"
-        ],
-        "group_labels": [
-          "正式 Top3"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "600633",
-        "name": "浙数文化",
-        "groups": [
-          "formal_top3"
-        ],
-        "group_labels": [
-          "正式 Top3"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "000990",
-        "name": "诚志股份",
-        "groups": [
-          "open_drive_watch"
-        ],
-        "group_labels": [
-          "早盘驱动观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "002201",
-        "name": "九鼎新材",
-        "groups": [
-          "open_drive_watch"
-        ],
-        "group_labels": [
-          "早盘驱动观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "002832",
-        "name": "比音勒芬",
-        "groups": [
-          "open_drive_watch"
-        ],
-        "group_labels": [
-          "早盘驱动观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "000980",
-        "name": "众泰汽车",
-        "groups": [
-          "overnight_limit_watch"
-        ],
-        "group_labels": [
-          "隔夜涨停观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "002929",
-        "name": "润建股份",
-        "groups": [
-          "overnight_limit_watch"
-        ],
-        "group_labels": [
-          "隔夜涨停观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "600986",
-        "name": "浙文互联",
-        "groups": [
-          "overnight_limit_watch"
-        ],
-        "group_labels": [
-          "隔夜涨停观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "002300",
-        "name": "太阳电缆",
-        "groups": [
-          "theme_rotation_watch"
-        ],
-        "group_labels": [
-          "题材轮动观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "600536",
-        "name": "中国软件",
-        "groups": [
-          "theme_rotation_watch"
-        ],
-        "group_labels": [
-          "题材轮动观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      },
-      {
-        "symbol": "601619",
-        "name": "嘉泽新能",
-        "groups": [
-          "theme_rotation_watch"
-        ],
-        "group_labels": [
-          "题材轮动观察"
-        ],
-        "original_text": "",
-        "summary_short": "",
-        "stance": "",
-        "catalyst": "",
-        "risk": "",
-        "action_hint": "暂无龙虾结论",
-        "status": "missing"
-      }
-    ],
+    "failed_count": 0,
+    "query_symbol_count": 0,
+    "source_groups": [],
+    "source_run_date": "2026-12-14",
+    "records": [],
     "final_ranking": {
-      "items": [
-        {
-          "rank": 1,
-          "symbol": "002174",
-          "name": "游族网络",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 2,
-          "symbol": "600633",
-          "name": "浙数文化",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 3,
-          "symbol": "000990",
-          "name": "诚志股份",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 4,
-          "symbol": "002201",
-          "name": "九鼎新材",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 5,
-          "symbol": "002832",
-          "name": "比音勒芬",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 6,
-          "symbol": "000980",
-          "name": "众泰汽车",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 7,
-          "symbol": "002929",
-          "name": "润建股份",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 8,
-          "symbol": "600986",
-          "name": "浙文互联",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 9,
-          "symbol": "002300",
-          "name": "太阳电缆",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 10,
-          "symbol": "600536",
-          "name": "中国软件",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        },
-        {
-          "rank": 11,
-          "symbol": "601619",
-          "name": "嘉泽新能",
-          "verdict": "",
-          "text": "暂无龙虾结论"
-        }
-      ],
+      "items": [],
       "summary": ""
     },
     "file": {
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-07-10\\overnight-report-brief.close.json",
-      "relative_path": "runs/2026-07-10/overnight-report-brief.close.json",
-      "exists": true,
-      "size": 101647,
-      "modified_at": "2026-07-10T15:08:05+08:00",
-      "sha256": "0a9f31a83382ca4e42b33071ed9e95d78a2b20131af41037c32567395daadecf"
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\overnight-report-brief.close.json",
+      "relative_path": "overnight-report-brief.close.json",
+      "exists": false
     }
   },
   "paper_trade": {
@@ -582,7 +308,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "ledger_status": "missing",
     "summary_status": "missing",
     "artifact_scope": "canonical",
-    "date": "2026-12-09",
+    "date": "2026-12-14",
     "source_close_date": "",
     "ledger_matches_selected_close": true,
     "summary": {},
@@ -592,12 +318,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "records_count": 0,
     "files": {
       "ledger": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-ledger.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-ledger.json",
         "relative_path": "paper-trade-ledger.json",
         "exists": false
       },
       "summary": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-summary.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-summary.json",
         "relative_path": "paper-trade-summary.json",
         "exists": false
       }
@@ -613,22 +339,22 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "proposals": [],
     "files": {
       "proposals": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\rule-upgrade-proposals.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\rule-upgrade-proposals.json",
         "relative_path": "rule-upgrade-proposals.json",
         "exists": false
       },
       "approvals": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\rule-upgrade-approvals.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\rule-upgrade-approvals.json",
         "relative_path": "rule-upgrade-approvals.json",
         "exists": false
       },
       "learning_validation": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\learning-validation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\learning-validation.json",
         "relative_path": "learning-validation.json",
         "exists": false
       },
       "implementation": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\rule-upgrade-implementation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\rule-upgrade-implementation.json",
         "relative_path": "rule-upgrade-implementation.json",
         "exists": false
       }
@@ -637,7 +363,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   "trader_review": {
     "schema_version": "trader_review_workbench.v1",
     "status": "missing",
-    "date": "2026-12-09",
+    "date": "2026-12-14",
     "title": "交易员复盘工作台",
     "one_liner": "正式票收益样本不足，复盘只做资料不足标记。 正式票收益偏弱但证据不足以证明选股逻辑失效，先按纪律内亏损和数据/执行缺口拆分。",
     "market_tone_label": "偏弱复盘",
@@ -646,9 +372,9 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "side_channel_sample_count": 0,
     "formal_return_text": "正式票收益样本不足，复盘只做资料不足标记。",
     "side_return_text": "旁路样本收益未完整定价，只能继续观察。",
-    "return_source_close_date": "2026-12-09",
-    "return_backfill_date": "2026-12-09",
-    "return_context_text": "2026-12-09 当前样本",
+    "return_source_close_date": "2026-12-14",
+    "return_backfill_date": "2026-12-14",
+    "return_context_text": "2026-12-14 当前样本",
     "cross_date_review_return": false,
     "core_cause": "正式票收益偏弱但证据不足以证明选股逻辑失效，先按纪律内亏损和数据/执行缺口拆分。",
     "consensus": {
@@ -729,37 +455,37 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     },
     "source_files": {
       "paper_trade_summary": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-summary.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-summary.json",
         "relative_path": "paper-trade-summary.json",
         "exists": false
       },
       "reverse_miss": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\reverse-miss.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\reverse-miss.json",
         "relative_path": "reverse-miss.json",
         "exists": false
       },
       "ultra_short_review": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\ultra-short-review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\ultra-short-review.json",
         "relative_path": "ultra-short-review.json",
         "exists": false
       },
       "longxia_second_review": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\second-review.longxia.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\second-review.longxia.review.json",
         "relative_path": "second-review.longxia.review.json",
         "exists": false
       },
       "longxia_second_review_validation": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\longxia-second-review-validation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\longxia-second-review-validation.json",
         "relative_path": "longxia-second-review-validation.json",
         "exists": false
       },
       "rule_upgrade_proposals": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\rule-upgrade-proposals.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\rule-upgrade-proposals.json",
         "relative_path": "rule-upgrade-proposals.json",
         "exists": false
       },
       "review_markdown": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\review-report.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\review-report.md",
         "relative_path": "review-report.md",
         "exists": false
       }
@@ -803,7 +529,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
           "status": "incomplete",
           "result_cn": "未到计划时间",
           "missing_or_risk_cn": [
-            "计划时间：2026-12-09T14:50+08:00",
+            "计划时间：2026-12-14T14:50+08:00",
             "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
           ]
         }
@@ -830,10 +556,10 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
             "morning-report.md"
           ],
           "write_files": [],
-          "status": "failed",
+          "status": "missed",
           "result_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
           "missing_or_risk_cn": [
-            "计划时间：2026-12-09T09:35+08:00",
+            "计划时间：2026-12-14T09:35+08:00",
             "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
           ]
         }
@@ -860,10 +586,10 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
             "noon-report.md"
           ],
           "write_files": [],
-          "status": "incomplete",
-          "result_cn": "未到计划时间",
+          "status": "failed",
+          "result_cn": "当天早报未成功生成，午报不能补选新票。",
           "missing_or_risk_cn": [
-            "计划时间：2026-12-09T11:35+08:00",
+            "计划时间：2026-12-14T11:35+08:00",
             "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
           ]
         }
@@ -893,7 +619,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
           "status": "incomplete",
           "result_cn": "未到计划时间",
           "missing_or_risk_cn": [
-            "计划时间：2026-12-09T20:00+08:00",
+            "计划时间：2026-12-14T20:00+08:00",
             "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
           ]
         }
@@ -906,7 +632,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\outer-gate.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\outer-gate.json",
         "relative_path": "outer-gate.json",
         "exists": false
       }
@@ -916,7 +642,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\domestic-gate.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\domestic-gate.json",
         "relative_path": "domestic-gate.json",
         "exists": false
       }
@@ -926,7 +652,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\emotion-trend-gate.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\emotion-trend-gate.json",
         "relative_path": "emotion-trend-gate.json",
         "exists": false
       }
@@ -936,7 +662,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\gates-protocol.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\gates-protocol.json",
         "relative_path": "gates-protocol.json",
         "exists": false
       }
@@ -946,7 +672,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\raw-watchlist.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\raw-watchlist.json",
         "relative_path": "raw-watchlist.json",
         "exists": false
       }
@@ -956,7 +682,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\filtered-pool.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\filtered-pool.json",
         "relative_path": "filtered-pool.json",
         "exists": false
       }
@@ -966,7 +692,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\candidate-score.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\candidate-score.json",
         "relative_path": "candidate-score.json",
         "exists": false
       }
@@ -976,7 +702,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\technical-check.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\technical-check.json",
         "relative_path": "technical-check.json",
         "exists": false
       }
@@ -986,7 +712,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.close.json",
         "relative_path": "four-layer-tracking.close.json",
         "exists": false
       }
@@ -996,7 +722,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.morning.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.morning.json",
         "relative_path": "four-layer-tracking.morning.json",
         "exists": false
       }
@@ -1006,7 +732,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.noon.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.noon.json",
         "relative_path": "four-layer-tracking.noon.json",
         "exists": false
       }
@@ -1016,7 +742,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.review.json",
         "relative_path": "four-layer-tracking.review.json",
         "exists": false
       }
@@ -1026,7 +752,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.close.json",
         "relative_path": "strategy-benchmark.close.json",
         "exists": false
       }
@@ -1036,7 +762,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.morning.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.morning.json",
         "relative_path": "strategy-benchmark.morning.json",
         "exists": false
       }
@@ -1046,7 +772,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.noon.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.noon.json",
         "relative_path": "strategy-benchmark.noon.json",
         "exists": false
       }
@@ -1056,7 +782,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.review.json",
         "relative_path": "strategy-benchmark.review.json",
         "exists": false
       }
@@ -1066,7 +792,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.close.json",
         "relative_path": "news-notice-sentiment.close.json",
         "exists": false
       }
@@ -1076,7 +802,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.morning.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.morning.json",
         "relative_path": "news-notice-sentiment.morning.json",
         "exists": false
       }
@@ -1086,7 +812,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.noon.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.noon.json",
         "relative_path": "news-notice-sentiment.noon.json",
         "exists": false
       }
@@ -1096,7 +822,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.review.json",
         "relative_path": "news-notice-sentiment.review.json",
         "exists": false
       }
@@ -1106,7 +832,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\overnight-report-brief.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\overnight-report-brief.close.json",
         "relative_path": "overnight-report-brief.close.json",
         "exists": false
       }
@@ -1116,7 +842,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.close.json",
         "relative_path": "multi-role-review.close.json",
         "exists": false
       }
@@ -1126,7 +852,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.morning.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.morning.json",
         "relative_path": "multi-role-review.morning.json",
         "exists": false
       }
@@ -1136,7 +862,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.noon.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.noon.json",
         "relative_path": "multi-role-review.noon.json",
         "exists": false
       }
@@ -1146,7 +872,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.review.json",
         "relative_path": "multi-role-review.review.json",
         "exists": false
       }
@@ -1156,7 +882,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.close.json",
         "relative_path": "report-quality-audit.close.json",
         "exists": false
       }
@@ -1166,7 +892,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.morning.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.morning.json",
         "relative_path": "report-quality-audit.morning.json",
         "exists": false
       }
@@ -1176,7 +902,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.noon.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.noon.json",
         "relative_path": "report-quality-audit.noon.json",
         "exists": false
       }
@@ -1186,7 +912,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.review.json",
         "relative_path": "report-quality-audit.review.json",
         "exists": false
       }
@@ -1196,7 +922,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\second-review.longxia.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\second-review.longxia.review.json",
         "relative_path": "second-review.longxia.review.json",
         "exists": false
       }
@@ -1206,7 +932,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\second-review.longxia.review.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\second-review.longxia.review.md",
         "relative_path": "second-review.longxia.review.md",
         "exists": false
       }
@@ -1216,7 +942,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\longxia-second-review-validation.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\longxia-second-review-validation.json",
         "relative_path": "longxia-second-review-validation.json",
         "exists": false
       }
@@ -1226,7 +952,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\longxia-second-review-validation.md",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\longxia-second-review-validation.md",
         "relative_path": "longxia-second-review-validation.md",
         "exists": false
       }
@@ -1236,7 +962,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\sector-split.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\sector-split.json",
         "relative_path": "sector-split.json",
         "exists": false
       }
@@ -1246,7 +972,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\execution-inputs.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\execution-inputs.json",
         "relative_path": "execution-inputs.json",
         "exists": false
       }
@@ -1256,22 +982,19 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\execution-decision.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\execution-decision.json",
         "relative_path": "execution-decision.json",
         "exists": false
       }
     },
     {
       "name": "morning-precheck.prefetch.json",
-      "status": "ok",
-      "records": 1,
+      "status": "missing",
+      "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-precheck.prefetch.json",
-        "relative_path": "runs/2026-12-09/morning-precheck.prefetch.json",
-        "exists": true,
-        "size": 3969,
-        "modified_at": "2026-12-09T09:00:17+08:00",
-        "sha256": "ba21098c66bffa6bda710715b381e9e4302b7c5d56dc49c1c20b87465e55655b"
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-precheck.prefetch.json",
+        "relative_path": "morning-precheck.prefetch.json",
+        "exists": false
       }
     },
     {
@@ -1279,7 +1002,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-risk-precheck.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-risk-precheck.json",
         "relative_path": "morning-risk-precheck.json",
         "exists": false
       }
@@ -1289,7 +1012,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.close.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.close.json",
         "relative_path": "data-acquisition-health.close.json",
         "exists": false
       }
@@ -1299,7 +1022,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.morning.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.morning.json",
         "relative_path": "data-acquisition-health.morning.json",
         "exists": false
       }
@@ -1309,7 +1032,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.noon.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.noon.json",
         "relative_path": "data-acquisition-health.noon.json",
         "exists": false
       }
@@ -1319,7 +1042,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.review.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.review.json",
         "relative_path": "data-acquisition-health.review.json",
         "exists": false
       }
@@ -1329,7 +1052,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\market-data.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\market-data.json",
         "relative_path": "market-data.json",
         "exists": false
       }
@@ -1339,7 +1062,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-ledger.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-ledger.json",
         "relative_path": "paper-trade-ledger.json",
         "exists": false
       }
@@ -1349,7 +1072,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-summary.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-summary.json",
         "relative_path": "paper-trade-summary.json",
         "exists": false
       }
@@ -1359,7 +1082,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-confirmation.1501.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-confirmation.1501.json",
         "relative_path": "close-confirmation.1501.json",
         "exists": false
       }
@@ -1369,7 +1092,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-watchlist.1501.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-watchlist.1501.json",
         "relative_path": "close-watchlist.1501.json",
         "exists": false
       }
@@ -1379,7 +1102,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-snapshot.1501.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-snapshot.1501.json",
         "relative_path": "close-snapshot.1501.json",
         "exists": false
       }
@@ -1389,7 +1112,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-confirmation.1501-run.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-confirmation.1501-run.json",
         "relative_path": "close-confirmation.1501-run.json",
         "exists": false
       }
@@ -1399,7 +1122,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\pool-governance.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\pool-governance.json",
         "relative_path": "pool-governance.json",
         "exists": false
       }
@@ -1409,12 +1132,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "ok",
       "records": 1,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\workflow-manifest.json",
-        "relative_path": "runs/2026-12-09/workflow-manifest.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\workflow-manifest.json",
+        "relative_path": "runs/2026-12-14/workflow-manifest.json",
         "exists": true,
-        "size": 34499,
-        "modified_at": "2026-12-09T09:39:35+08:00",
-        "sha256": "7132413643628f3f9f800c50815bdc6c0bfdad6f81f45a38dc5ab3e3718969f3"
+        "size": 14309,
+        "modified_at": "2026-12-14T11:35:14+08:00",
+        "sha256": "fa46fad339493af4c2cefcf2028490d674680d0405b22be5b4b31a65e075f621"
       }
     },
     {
@@ -1422,12 +1145,12 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "ok",
       "records": 1,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-lineage.json",
-        "relative_path": "runs/2026-12-09/data-lineage.json",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-lineage.json",
+        "relative_path": "runs/2026-12-14/data-lineage.json",
         "exists": true,
-        "size": 17439,
-        "modified_at": "2026-12-09T09:39:35+08:00",
-        "sha256": "3f2083cfa9811a2518ca9b7a2d1a36938ac36ee0c1d91d6e9fc7bc31a3be0dc0"
+        "size": 15997,
+        "modified_at": "2026-12-14T11:35:14+08:00",
+        "sha256": "d6234afa7cadf1f745b828245273afdbc18ed5610cb87b17803f5d3dc98d4ee3"
       }
     },
     {
@@ -1435,7 +1158,7 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "status": "missing",
       "records": 0,
       "file": {
-        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\raw-watchlist",
+        "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\raw-watchlist",
         "relative_path": "raw-watchlist/",
         "exists": false
       }
@@ -1443,7 +1166,8 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   ],
   "automation_schedule": {
     "by_status": {
-      "not_due": 3,
+      "not_due": 2,
+      "missed_schedule": 1,
       "precondition_failed": 1
     },
     "items": [
@@ -1452,23 +1176,23 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "label": "收盘报",
         "status": "not_due",
         "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T14:50+08:00",
+        "scheduled_at": "2026-12-14T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
       {
         "period": "morning",
         "label": "早报",
-        "status": "precondition_failed",
+        "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-12-09T09:35+08:00",
+        "scheduled_at": "2026-12-14T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
       {
         "period": "noon",
         "label": "午报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T11:35+08:00",
+        "status": "precondition_failed",
+        "reason_cn": "当天早报未成功生成，午报不能补选新票。",
+        "scheduled_at": "2026-12-14T11:35+08:00",
         "recovery_policy_cn": "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
       },
       {
@@ -1476,24 +1200,24 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "label": "复盘报",
         "status": "not_due",
         "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T20:00+08:00",
+        "scheduled_at": "2026-12-14T20:00+08:00",
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
-    "missed_count": 0,
+    "missed_count": 1,
     "failed_count": 1,
     "incomplete_count": 0
   },
   "web_panel_status_summary": {
     "schema_version": "web-panel-status-summary/v1",
-    "currentDate": "2026-12-09",
-    "current_date": "2026-12-09",
+    "currentDate": "2026-12-14",
+    "current_date": "2026-12-14",
     "status": "empty",
-    "headline_cn": "当前日期 2026-12-09：0/4 四报已生成，前置失败 1 项",
+    "headline_cn": "当前日期 2026-12-14：0/4 四报已生成，错过自动化 1 项，前置失败 1 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 22,
+      "missing_count": 32,
       "invalid_count": 1,
       "incomplete_count": 0,
       "headwind_count": 0,
@@ -1501,7 +1225,8 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "empty_count": 0
     },
     "schedule_counts": {
-      "not_due": 3,
+      "not_due": 2,
+      "missed_schedule": 1,
       "precondition_failed": 1
     },
     "schedule_items": [
@@ -1510,23 +1235,23 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "label": "收盘报",
         "status": "not_due",
         "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T14:50+08:00",
+        "scheduled_at": "2026-12-14T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
       {
         "period": "morning",
         "label": "早报",
-        "status": "precondition_failed",
+        "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-12-09T09:35+08:00",
+        "scheduled_at": "2026-12-14T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
       {
         "period": "noon",
         "label": "午报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T11:35+08:00",
+        "status": "precondition_failed",
+        "reason_cn": "当天早报未成功生成，午报不能补选新票。",
+        "scheduled_at": "2026-12-14T11:35+08:00",
         "recovery_policy_cn": "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
       },
       {
@@ -1534,25 +1259,26 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "label": "复盘报",
         "status": "not_due",
         "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T20:00+08:00",
+        "scheduled_at": "2026-12-14T20:00+08:00",
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
     "missing_reports": [
-      "morning"
+      "morning",
+      "noon"
     ],
     "user_visible_note_cn": "顶部状态条只统计当前应当已经落盘的异常项；复盘未到时间、链路说明性节点和环境偏谨慎不再算作缺失或扫描不完整。"
   },
   "top_status_summary": {
     "schema_version": "web-panel-status-summary/v1",
-    "currentDate": "2026-12-09",
-    "current_date": "2026-12-09",
+    "currentDate": "2026-12-14",
+    "current_date": "2026-12-14",
     "status": "empty",
-    "headline_cn": "当前日期 2026-12-09：0/4 四报已生成，前置失败 1 项",
+    "headline_cn": "当前日期 2026-12-14：0/4 四报已生成，错过自动化 1 项，前置失败 1 项",
     "report_ready_count": 0,
     "report_total_count": 4,
     "status_detail_counts": {
-      "missing_count": 22,
+      "missing_count": 32,
       "invalid_count": 1,
       "incomplete_count": 0,
       "headwind_count": 0,
@@ -1560,7 +1286,8 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
       "empty_count": 0
     },
     "schedule_counts": {
-      "not_due": 3,
+      "not_due": 2,
+      "missed_schedule": 1,
       "precondition_failed": 1
     },
     "schedule_items": [
@@ -1569,23 +1296,23 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "label": "收盘报",
         "status": "not_due",
         "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T14:50+08:00",
+        "scheduled_at": "2026-12-14T14:50+08:00",
         "recovery_policy_cn": "收盘报 14:50 必须有真实尾盘锁定快照；15:01 后若没有锁定快照，不得把后导出的自选股伪装成 14:50 决策。"
       },
       {
         "period": "morning",
         "label": "早报",
-        "status": "precondition_failed",
+        "status": "missed_schedule",
         "reason_cn": "计划时间已过，但正式报告或对应运行记录未落盘。",
-        "scheduled_at": "2026-12-09T09:35+08:00",
+        "scheduled_at": "2026-12-14T09:35+08:00",
         "recovery_policy_cn": "早报只允许在盘前/早盘窗口用当时新导出的行情快照补跑；进入午后或盘后后，不得伪造 09:35 早报，只能记录错过原因并让午报/复盘按缺口处理。"
       },
       {
         "period": "noon",
         "label": "午报",
-        "status": "not_due",
-        "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T11:35+08:00",
+        "status": "precondition_failed",
+        "reason_cn": "当天早报未成功生成，午报不能补选新票。",
+        "scheduled_at": "2026-12-14T11:35+08:00",
         "recovery_policy_cn": "午报只允许在午盘到收盘前按早报 handoff 对象补跑；收盘后不得伪造或补造 11:35 午报，收盘报只能全池重扫并如实记录午报缺口。"
       },
       {
@@ -1593,12 +1320,13 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
         "label": "复盘报",
         "status": "not_due",
         "reason_cn": "未到计划时间",
-        "scheduled_at": "2026-12-09T20:00+08:00",
+        "scheduled_at": "2026-12-14T20:00+08:00",
         "recovery_policy_cn": "复盘报可以盘后补跑，但只能回放已存在且成功的收盘/早报/午报；前三报缺失或失败时不得合成原始结论。"
       }
     ],
     "missing_reports": [
-      "morning"
+      "morning",
+      "noon"
     ],
     "user_visible_note_cn": "顶部状态条只统计当前应当已经落盘的异常项；复盘未到时间、链路说明性节点和环境偏谨慎不再算作缺失或扫描不完整。"
   },
@@ -1606,372 +1334,369 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
   "artifacts": [
     {
       "name": "close-report.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-report.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-report.json",
       "relative_path": "close-report.json",
       "exists": false
     },
     {
       "name": "morning-report.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-report.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-report.json",
       "relative_path": "morning-report.json",
       "exists": false
     },
     {
       "name": "noon-report.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\noon-report.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\noon-report.json",
       "relative_path": "noon-report.json",
       "exists": false
     },
     {
       "name": "review-report.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\review-report.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\review-report.json",
       "relative_path": "review-report.json",
       "exists": false
     },
     {
       "name": "close-report.md",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-report.md",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-report.md",
       "relative_path": "close-report.md",
       "exists": false
     },
     {
       "name": "morning-report.md",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-report.md",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-report.md",
       "relative_path": "morning-report.md",
       "exists": false
     },
     {
       "name": "noon-report.md",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\noon-report.md",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\noon-report.md",
       "relative_path": "noon-report.md",
       "exists": false
     },
     {
       "name": "review-report.md",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\review-report.md",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\review-report.md",
       "relative_path": "review-report.md",
       "exists": false
     },
     {
       "name": "outer-gate.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\outer-gate.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\outer-gate.json",
       "relative_path": "outer-gate.json",
       "exists": false
     },
     {
       "name": "domestic-gate.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\domestic-gate.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\domestic-gate.json",
       "relative_path": "domestic-gate.json",
       "exists": false
     },
     {
       "name": "emotion-trend-gate.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\emotion-trend-gate.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\emotion-trend-gate.json",
       "relative_path": "emotion-trend-gate.json",
       "exists": false
     },
     {
       "name": "gates-protocol.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\gates-protocol.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\gates-protocol.json",
       "relative_path": "gates-protocol.json",
       "exists": false
     },
     {
       "name": "raw-watchlist.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\raw-watchlist.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\raw-watchlist.json",
       "relative_path": "raw-watchlist.json",
       "exists": false
     },
     {
       "name": "filtered-pool.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\filtered-pool.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\filtered-pool.json",
       "relative_path": "filtered-pool.json",
       "exists": false
     },
     {
       "name": "candidate-score.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\candidate-score.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\candidate-score.json",
       "relative_path": "candidate-score.json",
       "exists": false
     },
     {
       "name": "technical-check.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\technical-check.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\technical-check.json",
       "relative_path": "technical-check.json",
       "exists": false
     },
     {
       "name": "four-layer-tracking.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.close.json",
       "relative_path": "four-layer-tracking.close.json",
       "exists": false
     },
     {
       "name": "four-layer-tracking.morning.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.morning.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.morning.json",
       "relative_path": "four-layer-tracking.morning.json",
       "exists": false
     },
     {
       "name": "four-layer-tracking.noon.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.noon.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.noon.json",
       "relative_path": "four-layer-tracking.noon.json",
       "exists": false
     },
     {
       "name": "four-layer-tracking.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\four-layer-tracking.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\four-layer-tracking.review.json",
       "relative_path": "four-layer-tracking.review.json",
       "exists": false
     },
     {
       "name": "strategy-benchmark.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.close.json",
       "relative_path": "strategy-benchmark.close.json",
       "exists": false
     },
     {
       "name": "strategy-benchmark.morning.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.morning.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.morning.json",
       "relative_path": "strategy-benchmark.morning.json",
       "exists": false
     },
     {
       "name": "strategy-benchmark.noon.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.noon.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.noon.json",
       "relative_path": "strategy-benchmark.noon.json",
       "exists": false
     },
     {
       "name": "strategy-benchmark.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\strategy-benchmark.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\strategy-benchmark.review.json",
       "relative_path": "strategy-benchmark.review.json",
       "exists": false
     },
     {
       "name": "news-notice-sentiment.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.close.json",
       "relative_path": "news-notice-sentiment.close.json",
       "exists": false
     },
     {
       "name": "news-notice-sentiment.morning.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.morning.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.morning.json",
       "relative_path": "news-notice-sentiment.morning.json",
       "exists": false
     },
     {
       "name": "news-notice-sentiment.noon.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.noon.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.noon.json",
       "relative_path": "news-notice-sentiment.noon.json",
       "exists": false
     },
     {
       "name": "news-notice-sentiment.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\news-notice-sentiment.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\news-notice-sentiment.review.json",
       "relative_path": "news-notice-sentiment.review.json",
       "exists": false
     },
     {
       "name": "overnight-report-brief.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\overnight-report-brief.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\overnight-report-brief.close.json",
       "relative_path": "overnight-report-brief.close.json",
       "exists": false
     },
     {
       "name": "multi-role-review.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.close.json",
       "relative_path": "multi-role-review.close.json",
       "exists": false
     },
     {
       "name": "multi-role-review.morning.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.morning.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.morning.json",
       "relative_path": "multi-role-review.morning.json",
       "exists": false
     },
     {
       "name": "multi-role-review.noon.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.noon.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.noon.json",
       "relative_path": "multi-role-review.noon.json",
       "exists": false
     },
     {
       "name": "multi-role-review.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\multi-role-review.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\multi-role-review.review.json",
       "relative_path": "multi-role-review.review.json",
       "exists": false
     },
     {
       "name": "report-quality-audit.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.close.json",
       "relative_path": "report-quality-audit.close.json",
       "exists": false
     },
     {
       "name": "report-quality-audit.morning.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.morning.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.morning.json",
       "relative_path": "report-quality-audit.morning.json",
       "exists": false
     },
     {
       "name": "report-quality-audit.noon.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.noon.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.noon.json",
       "relative_path": "report-quality-audit.noon.json",
       "exists": false
     },
     {
       "name": "report-quality-audit.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\report-quality-audit.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\report-quality-audit.review.json",
       "relative_path": "report-quality-audit.review.json",
       "exists": false
     },
     {
       "name": "second-review.longxia.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\second-review.longxia.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\second-review.longxia.review.json",
       "relative_path": "second-review.longxia.review.json",
       "exists": false
     },
     {
       "name": "second-review.longxia.review.md",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\second-review.longxia.review.md",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\second-review.longxia.review.md",
       "relative_path": "second-review.longxia.review.md",
       "exists": false
     },
     {
       "name": "longxia-second-review-validation.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\longxia-second-review-validation.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\longxia-second-review-validation.json",
       "relative_path": "longxia-second-review-validation.json",
       "exists": false
     },
     {
       "name": "longxia-second-review-validation.md",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\longxia-second-review-validation.md",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\longxia-second-review-validation.md",
       "relative_path": "longxia-second-review-validation.md",
       "exists": false
     },
     {
       "name": "sector-split.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\sector-split.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\sector-split.json",
       "relative_path": "sector-split.json",
       "exists": false
     },
     {
       "name": "execution-inputs.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\execution-inputs.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\execution-inputs.json",
       "relative_path": "execution-inputs.json",
       "exists": false
     },
     {
       "name": "execution-decision.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\execution-decision.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\execution-decision.json",
       "relative_path": "execution-decision.json",
       "exists": false
     },
     {
       "name": "morning-precheck.prefetch.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-precheck.prefetch.json",
-      "relative_path": "runs/2026-12-09/morning-precheck.prefetch.json",
-      "exists": true,
-      "size": 3969,
-      "modified_at": "2026-12-09T09:00:17+08:00",
-      "sha256": "ba21098c66bffa6bda710715b381e9e4302b7c5d56dc49c1c20b87465e55655b"
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-precheck.prefetch.json",
+      "relative_path": "morning-precheck.prefetch.json",
+      "exists": false
     },
     {
       "name": "morning-risk-precheck.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\morning-risk-precheck.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\morning-risk-precheck.json",
       "relative_path": "morning-risk-precheck.json",
       "exists": false
     },
     {
       "name": "data-acquisition-health.close.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.close.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.close.json",
       "relative_path": "data-acquisition-health.close.json",
       "exists": false
     },
     {
       "name": "data-acquisition-health.morning.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.morning.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.morning.json",
       "relative_path": "data-acquisition-health.morning.json",
       "exists": false
     },
     {
       "name": "data-acquisition-health.noon.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.noon.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.noon.json",
       "relative_path": "data-acquisition-health.noon.json",
       "exists": false
     },
     {
       "name": "data-acquisition-health.review.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-acquisition-health.review.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-acquisition-health.review.json",
       "relative_path": "data-acquisition-health.review.json",
       "exists": false
     },
     {
       "name": "market-data.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\market-data.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\market-data.json",
       "relative_path": "market-data.json",
       "exists": false
     },
     {
       "name": "paper-trade-ledger.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-ledger.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-ledger.json",
       "relative_path": "paper-trade-ledger.json",
       "exists": false
     },
     {
       "name": "paper-trade-summary.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\paper-trade-summary.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\paper-trade-summary.json",
       "relative_path": "paper-trade-summary.json",
       "exists": false
     },
     {
       "name": "close-confirmation.1501.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-confirmation.1501.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-confirmation.1501.json",
       "relative_path": "close-confirmation.1501.json",
       "exists": false
     },
     {
       "name": "close-watchlist.1501.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-watchlist.1501.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-watchlist.1501.json",
       "relative_path": "close-watchlist.1501.json",
       "exists": false
     },
     {
       "name": "close-snapshot.1501.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-snapshot.1501.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-snapshot.1501.json",
       "relative_path": "close-snapshot.1501.json",
       "exists": false
     },
     {
       "name": "close-confirmation.1501-run.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\close-confirmation.1501-run.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\close-confirmation.1501-run.json",
       "relative_path": "close-confirmation.1501-run.json",
       "exists": false
     },
     {
       "name": "pool-governance.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\pool-governance.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\pool-governance.json",
       "relative_path": "pool-governance.json",
       "exists": false
     },
     {
       "name": "workflow-manifest.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\workflow-manifest.json",
-      "relative_path": "runs/2026-12-09/workflow-manifest.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\workflow-manifest.json",
+      "relative_path": "runs/2026-12-14/workflow-manifest.json",
       "exists": true,
-      "size": 34499,
-      "modified_at": "2026-12-09T09:39:35+08:00",
-      "sha256": "7132413643628f3f9f800c50815bdc6c0bfdad6f81f45a38dc5ab3e3718969f3"
+      "size": 14309,
+      "modified_at": "2026-12-14T11:35:14+08:00",
+      "sha256": "fa46fad339493af4c2cefcf2028490d674680d0405b22be5b4b31a65e075f621"
     },
     {
       "name": "data-lineage.json",
-      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-09\\data-lineage.json",
-      "relative_path": "runs/2026-12-09/data-lineage.json",
+      "path": "C:\\Users\\1\\.openclaw-tdxclaw\\.openclaw\\workspace-tdxclaw\\tdx-ag-three-period-split\\runs\\2026-12-14\\data-lineage.json",
+      "relative_path": "runs/2026-12-14/data-lineage.json",
       "exists": true,
-      "size": 17439,
-      "modified_at": "2026-12-09T09:39:35+08:00",
-      "sha256": "3f2083cfa9811a2518ca9b7a2d1a36938ac36ee0c1d91d6e9fc7bc31a3be0dc0"
+      "size": 15997,
+      "modified_at": "2026-12-14T11:35:14+08:00",
+      "sha256": "d6234afa7cadf1f745b828245273afdbc18ed5610cb87b17803f5d3dc98d4ee3"
     }
   ],
   "summary": {
@@ -1981,14 +1706,15 @@ window.THREE_PERIOD_PANEL_STATE_FULL = {
     "four_layer_visible": 0,
     "rule_upgrade_pending": 0,
     "trader_review_status": "missing",
-    "data_sources_ok": 3,
+    "data_sources_ok": 2,
     "warnings": 0,
-    "automation_missed": 0,
+    "automation_missed": 1,
     "automation_failed": 1,
     "automation_incomplete": 0,
-    "lineage_nodes": 37,
+    "lineage_nodes": 36,
     "automation_status_counts": {
-      "not_due": 3,
+      "missed_schedule": 1,
+      "not_due": 2,
       "precondition_failed": 1
     },
     "panel_payload_mode": "full"
